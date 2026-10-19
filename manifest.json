@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "omarchy_plus_arrange.monitor",
   "name": "Display (Arrange)",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Claude Code / Thomas Alt",
   "description": "Replaces the Omarchy display widget with a clone that adds Left/Top/Right arrangement for a second monitor and one-click display resolution switching.",
   "kinds": [

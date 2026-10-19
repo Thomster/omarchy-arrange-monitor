@@ -593,7 +593,10 @@ Panel {
     open: root.opened
     focusTarget: keyCatcher
     contentWidth: panel.fittedContentWidth(Style.space(380))
-    contentHeight: panel.fittedContentHeight(panelColumn.implicitHeight, Style.space(560))
+    // No fixed cap (the stock monitor panel's 560 is too short once Display
+    // Resolution, two display rows and Arrangement are all shown); the card
+    // still stops at the available screen height and scrolls from there.
+    contentHeight: panel.fittedContentHeight(panelColumn.implicitHeight)
 
     PanelKeyCatcher {
       id: keyCatcher

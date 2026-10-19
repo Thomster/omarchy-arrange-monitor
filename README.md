@@ -64,7 +64,7 @@ Part of a set of drop-in replacements for Omarchy's stock bar widgets, all named
 
 ## Changelog
 
-Current version: **2.0.0**. See [CHANGELOG.md](CHANGELOG.md).
+Current version: **2.0.1**. See [CHANGELOG.md](CHANGELOG.md).
 
 ## How this came to be
 

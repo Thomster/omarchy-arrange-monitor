@@ -3,6 +3,12 @@
 All notable changes to omarchy-arrange-monitor. Versions follow [Semantic Versioning](https://semver.org/).
 Versions before the release of 2026-09-30 were assigned retroactively from the commit history.
 
+## 2.0.1 – 2026-10-19
+
+### Fixed
+
+- The Left/Top/Right arrangement buttons sat below the panel's bottom edge and only showed after scrolling (seen on the iMac with a second monitor: Display Resolution, scale presets and two display rows above them). The panel kept the stock monitor panel's fixed 560 px height cap; it now grows to its content and only scrolls when the screen itself is too short.
+
 ## 2.0.0 – 2026-09-30
 
 ### Changed
