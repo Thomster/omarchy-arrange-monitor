@@ -21,6 +21,7 @@ Below the brightness slider, a **Display Resolution** section switches the
 focused monitor between a few sizes with one click. Defaults are
 3840×2160 (scale 1.5), 2560×1440 and 1920×1080 (scale 1). Only sizes the
 monitor offers are shown, and the section hides with fewer than two. The
+iMac18,3 (2017) panel offers all three, like the iMac19,1 (2019). The
 switch keeps the monitor's position and color-management preset (e.g. `dp3`)
 and picks the highest refresh rate for that size.
 

@@ -58,7 +58,7 @@ Panel {
   // Offered sizes and the scale each one gets. Override per bar entry with a
   // "resolutions" setting in shell.json. Only sizes the focused monitor
   // actually offers are shown, and the section hides with fewer than two.
-  // Defaults: the iMac19,1 panel's 4K mode at 1.5 (a 2560x1440 workspace),
+  // Defaults: the iMac18,3 / iMac19,1 panel's 4K mode at 1.5 (a 2560x1440 workspace),
   // and 1440p/1080p at 1.
   readonly property var resolutionPresets: setting("resolutions", [
     { size: "3840x2160", scale: 1.5 },
